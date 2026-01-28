@@ -1,0 +1,30 @@
+sample_dictionary={"name":"Malek", "age":14, "country":"UK"}
+print(f"\nsample_dictionary\n")
+
+# Total no. of items
+
+print("\n number of items in sample dictionary =", len(sample_dictionary))
+
+#get list of keys only
+print(sample_dictionary.keys(), "\n")
+
+#get list of values only
+print(sample_dictionary.values(), "\n")
+
+# get leys amd values by using for loop
+for key in sample_dictionary.keys():
+    print(key, sample_dictionary[key])
+
+print(f" age = {sample_dictionary["age"]}\n")
+# check
+sentence = input("what is you sentence")
+letters={"a":0, "e":0, "i":0, "o":0, "u":0}
+
+for y in sentence:
+    for z in letters:
+        if y == z:
+            letters[z]+=1
+
+for y in letters:
+    print(y, letters[y])
+    print("\n")
